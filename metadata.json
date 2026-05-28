@@ -1,0 +1,6 @@
+{
+  "name": "Gmail Health Check Tool",
+  "description": "A tool that securely analyzes 1,000 of your recent emails to extract sender frequency analytics, category weights, and actionable insights with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
